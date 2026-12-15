@@ -1,0 +1,7 @@
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+python-install.log
+.tmp_dataset_review/
+.vscode/
