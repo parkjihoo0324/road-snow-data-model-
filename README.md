@@ -1,3 +1,9 @@
+## 최신 라즈베리 파이 눈 인식 프로그램
+
+[Pi 4용 설치 및 아두이노 USB 통신 설명서](raspberry-pi-road-snow/README.md) · [프로그램 폴더](raspberry-pi-road-snow/)
+
+---
+
 # Road Snow Classifier — training project
 
 A beginner-friendly experimental classifier for deciding whether visible snow or slush is on a road surface.
